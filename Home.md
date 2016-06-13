@@ -1,1 +1,13 @@
-Welcome to the cordova-banner-notification wiki!
+
+Requirements:
+- Cordova
+- iOS platform installed for cordova
+- Working on a Mac (for iOS development)
+
+This plugin can be installed through the command line interface (CLI) using this command in the root of your project:
+
+```bash
+cordova plugins add https://github.com/DavidBriglio/cordova-banner-notification
+```
+
+There are no more steps required for installation.
