@@ -20,7 +20,7 @@ For example:
 ```javascript
 cordova.plugins.notification.addListener(function(banner){
   
-  switch(banner.id){
+  switch(banner.customId){
     case 20:
       alert("20!");
       break;
