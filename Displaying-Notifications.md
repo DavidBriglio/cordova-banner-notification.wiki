@@ -1,4 +1,3 @@
-# Displaying Notifications
 
 To display the notification, the 'show' method must be called. This method takes one object as a parameter.
 
