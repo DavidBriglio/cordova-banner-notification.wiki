@@ -41,7 +41,7 @@ textcolor:
   blue:255
 
 *NOTE: Currently multiple banners can be displayed at once, meaning they 
-       will be shown on top of one another.When adding an alpha value to 
+       will be shown on top of one another. When adding an alpha value to 
        the banner, this may show other banners coming in/out on top/below
        the current one.
 
