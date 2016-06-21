@@ -26,6 +26,7 @@ backcolor/textcolor object structure:
   green:255,
   blue:255
 }
+
 /*
 If any of these values are omitted, they are defaulted to the following values:
 backcolor:
@@ -44,7 +45,6 @@ textcolor:
        will be shown on top of one another. When adding an alpha value to 
        the banner, this may show other banners coming in/out on top/below
        the current one.
-
 */
 ```
 
