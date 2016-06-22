@@ -15,7 +15,7 @@ The object must be structured with the following arguments:
 |animationIn|String|The animation that will be performed by the banner to insert itself onto the screen. Options are: 'top', 'bottom', 'left', 'right'. These are the directions that the banner will appear from. The default if omitted is 'top'.|Y|
 |animationOut|String|Identical to 'animationIn' but for when the banner leaves the screen. The default is also 'top'.|Y|
 |backcolor|Object|An object that is structured with parameters 'red', 'green', and 'blue' on a scale of 0-255. This will set the banner colour. If omitted the colour will be taken from the notification area colour.|Y|
-|textcolor|Objcet|Identical to the backcolor, but for the text colour. If omitted the default is white.|Y|
+|textcolor|Object|Identical to the backcolor, but for the text colour. If omitted the default is white.|Y|
 
 
 backcolor/textcolor object structure:
